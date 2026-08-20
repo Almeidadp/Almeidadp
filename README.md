@@ -16,7 +16,7 @@
 </div>
 
 ## 📌 About me
-- 🎓 **Education:** Biological Sciences (Bachelor's and Licentiate's degrees) and Data Science (In progress)
+- 🎓 **Education:** Data Science (In progress)
 - 💼 **Currently:** Focused on Data Science and Bioinformatics
 - 🛠 **Skills:** Python, HTML, MySql, CSS, Javascript, PostgreSQL, Pandas, Numpy, 
 - 🌎 **Languages:** Portuguese (native), English (intermediate), Spanish (basic)
