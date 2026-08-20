@@ -32,6 +32,8 @@
 
 
 ## 📂 Featured Projects
+
+- 🔹 [Bioinformatics Pipeline](https://github.com/Almeidadp/bioinformatics-18S-phylogeny-pipeline/tree/main)
 - 🔹 [Challenge TelecomX Alura](https://github.com/Almeidadp/challenge-TelecomX-Alura)
 - 🔹 [Challenge TelecomX Alura 2 - Machine Learning](https://github.com/Almeidadp/Challenge_TelecomX_2)
 - 🔹 [Análise de Dados de Câncer no Brasil (2015 a 2014)](https://github.com/Almeidadp/Analise_cancer_brasill)
