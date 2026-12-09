@@ -15,7 +15,9 @@
 
 ## 🌿 Sobre mim
 
-Sou biólogo, mestre em Ciências Ambientais e doutorando em **Biodiversidade Tropical (UNIFAP)**, com mais de seis anos de experiência em **consultoria ambiental, vigilância entomológica e pesquisa científica** na Amazônia. Hoje estou unindo essa base de campo com **ciência de dados**: curso Tecnologia em Ciência de Dados e uso Python, SQL e SIG para analisar desmatamento, queimadas, biodiversidade e sequências de DNA.
+<p align="justify">
+  Sou biólogo, mestre em Ciências Ambientais e doutorando em <b>Biodiversidade Tropical (UNIFAP)</b>, com mais de seis anos de experiência em <b>consultoria ambiental, vigilância entomológica e pesquisa científica</b> na Amazônia. Hoje estou unindo essa base de campo com <b>ciência de dados</b>: curso Tecnologia em Ciência de Dados e uso Python, SQL e SIG para analisar desmatamento, queimadas, biodiversidade e sequências de DNA.
+</p>
 
 - 🛰️ **Agora:** construindo um portfólio de **ciência de dados ambiental** com dados públicos (INPE/PRODES, queimadas) do Amapá
 - 🧬 **Pesquisa:** diversidade de hemoparasitos Apicomplexa em lagartos da Amazônia Oriental — morfologia, biologia molecular e filogenia (18S rDNA)
@@ -112,5 +114,5 @@ Sou biólogo, mestre em Ciências Ambientais e doutorando em **Biodiversidade Tr
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Almeidadp&layout=compact&hide=html,css&theme=default&hide_border=true" alt="Linguagens mais usadas">
+  <img src="./metrics.languages.svg" alt="Linguagens mais usadas">
 </p>
